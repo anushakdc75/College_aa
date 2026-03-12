@@ -1,0 +1,295 @@
+CETCode,College,Branch,Location,GM,2AG,2BG,3AG,3BG,SCG,STG
+E001,RV College of Engineering,Computer Science,Bangalore,450,1950,2150,2450,2650,6450,7450
+E002,RV College of Engineering,Information Science,Bangalore,850,2350,2550,2850,3050,6850,7850
+E003,RV College of Engineering,Electronics & Communication,Bangalore,1950,3450,3650,3950,4150,7950,8950
+E004,RV College of Engineering,Artificial Intelligence & ML,Bangalore,1250,2750,2950,3250,3450,7250,8250
+E005,RV College of Engineering,Mechanical,Bangalore,3950,5450,5650,5950,6150,9950,10950
+E006,RV College of Engineering,Civil,Bangalore,6450,7950,8150,8450,8650,12450,13450
+E007,BMS College of Engineering,Computer Science,Bangalore,700,2200,2400,2700,2900,6700,7700
+E008,BMS College of Engineering,Information Science,Bangalore,1100,2600,2800,3100,3300,7100,8100
+E009,BMS College of Engineering,Electronics & Communication,Bangalore,2200,3700,3900,4200,4400,8200,9200
+E010,BMS College of Engineering,Artificial Intelligence & ML,Bangalore,1500,3000,3200,3500,3700,7500,8500
+E011,BMS College of Engineering,Mechanical,Bangalore,4200,5700,5900,6200,6400,10200,11200
+E012,BMS College of Engineering,Civil,Bangalore,6700,8200,8400,8700,8900,12700,13700
+E013,MS Ramaiah Institute of Technology,Computer Science,Bangalore,500,2000,2200,2500,2700,6500,7500
+E014,MS Ramaiah Institute of Technology,Information Science,Bangalore,900,2400,2600,2900,3100,6900,7900
+E015,MS Ramaiah Institute of Technology,Electronics & Communication,Bangalore,2000,3500,3700,4000,4200,8000,9000
+E016,MS Ramaiah Institute of Technology,Artificial Intelligence & ML,Bangalore,1300,2800,3000,3300,3500,7300,8300
+E017,MS Ramaiah Institute of Technology,Mechanical,Bangalore,4000,5500,5700,6000,6200,10000,11000
+E018,MS Ramaiah Institute of Technology,Civil,Bangalore,6500,8000,8200,8500,8700,12500,13500
+E019,PES University RR Campus,Computer Science,Bangalore,800,2300,2500,2800,3000,6800,7800
+E020,PES University RR Campus,Information Science,Bangalore,1200,2700,2900,3200,3400,7200,8200
+E021,PES University RR Campus,Electronics & Communication,Bangalore,2300,3800,4000,4300,4500,8300,9300
+E022,PES University RR Campus,Artificial Intelligence & ML,Bangalore,1600,3100,3300,3600,3800,7600,8600
+E023,PES University RR Campus,Mechanical,Bangalore,4300,5800,6000,6300,6500,10300,11300
+E024,PES University RR Campus,Civil,Bangalore,6800,8300,8500,8800,9000,12800,13800
+E025,BMS Institute of Technology,Computer Science,Bangalore,1100,2600,2800,3100,3300,7100,8100
+E026,BMS Institute of Technology,Information Science,Bangalore,1500,3000,3200,3500,3700,7500,8500
+E027,BMS Institute of Technology,Electronics & Communication,Bangalore,2600,4100,4300,4600,4800,8600,9600
+E028,BMS Institute of Technology,Artificial Intelligence & ML,Bangalore,1900,3400,3600,3900,4100,7900,8900
+E029,BMS Institute of Technology,Mechanical,Bangalore,4600,6100,6300,6600,6800,10600,11600
+E030,BMS Institute of Technology,Civil,Bangalore,7100,8600,8800,9100,9300,13100,14100
+E031,Dayananda Sagar College of Engineering,Computer Science,Bangalore,3200,4700,4900,5200,5400,9200,10200
+E032,Dayananda Sagar College of Engineering,Information Science,Bangalore,3600,5100,5300,5600,5800,9600,10600
+E033,Dayananda Sagar College of Engineering,Electronics & Communication,Bangalore,4700,6200,6400,6700,6900,10700,11700
+E034,Dayananda Sagar College of Engineering,Artificial Intelligence & ML,Bangalore,4000,5500,5700,6000,6200,10000,11000
+E035,Dayananda Sagar College of Engineering,Mechanical,Bangalore,6700,8200,8400,8700,8900,12700,13700
+E036,Dayananda Sagar College of Engineering,Civil,Bangalore,9200,10700,10900,11200,11400,15200,16200
+E037,Bangalore Institute of Technology,Computer Science,Bangalore,2300,3800,4000,4300,4500,8300,9300
+E038,Bangalore Institute of Technology,Information Science,Bangalore,2700,4200,4400,4700,4900,8700,9700
+E039,Bangalore Institute of Technology,Electronics & Communication,Bangalore,3800,5300,5500,5800,6000,9800,10800
+E040,Bangalore Institute of Technology,Artificial Intelligence & ML,Bangalore,3100,4600,4800,5100,5300,9100,10100
+E041,Bangalore Institute of Technology,Mechanical,Bangalore,5800,7300,7500,7800,8000,11800,12800
+E042,Bangalore Institute of Technology,Civil,Bangalore,8300,9800,10000,10300,10500,14300,15300
+E043,RNS Institute of Technology,Computer Science,Bangalore,2500,4000,4200,4500,4700,8500,9500
+E044,RNS Institute of Technology,Information Science,Bangalore,2900,4400,4600,4900,5100,8900,9900
+E045,RNS Institute of Technology,Electronics & Communication,Bangalore,4000,5500,5700,6000,6200,10000,11000
+E046,RNS Institute of Technology,Artificial Intelligence & ML,Bangalore,3300,4800,5000,5300,5500,9300,10300
+E047,RNS Institute of Technology,Mechanical,Bangalore,6000,7500,7700,8000,8200,12000,13000
+E048,RNS Institute of Technology,Civil,Bangalore,8500,10000,10200,10500,10700,14500,15500
+E049,BNM Institute of Technology,Computer Science,Bangalore,2800,4300,4500,4800,5000,8800,9800
+E050,BNM Institute of Technology,Information Science,Bangalore,3200,4700,4900,5200,5400,9200,10200
+E051,BNM Institute of Technology,Electronics & Communication,Bangalore,4300,5800,6000,6300,6500,10300,11300
+E052,BNM Institute of Technology,Artificial Intelligence & ML,Bangalore,3600,5100,5300,5600,5800,9600,10600
+E053,BNM Institute of Technology,Mechanical,Bangalore,6300,7800,8000,8300,8500,12300,13300
+E054,BNM Institute of Technology,Civil,Bangalore,8800,10300,10500,10800,11000,14800,15800
+E055,Nitte Meenakshi Institute of Technology,Computer Science,Bangalore,4000,5500,5700,6000,6200,10000,11000
+E056,Nitte Meenakshi Institute of Technology,Information Science,Bangalore,4400,5900,6100,6400,6600,10400,11400
+E057,Nitte Meenakshi Institute of Technology,Electronics & Communication,Bangalore,5500,7000,7200,7500,7700,11500,12500
+E058,Nitte Meenakshi Institute of Technology,Artificial Intelligence & ML,Bangalore,4800,6300,6500,6800,7000,10800,11800
+E059,Nitte Meenakshi Institute of Technology,Mechanical,Bangalore,7500,9000,9200,9500,9700,13500,14500
+E060,Nitte Meenakshi Institute of Technology,Civil,Bangalore,10000,11500,11700,12000,12200,16000,17000
+E061,New Horizon College of Engineering,Computer Science,Bangalore,2900,4400,4600,4900,5100,8900,9900
+E062,New Horizon College of Engineering,Information Science,Bangalore,3300,4800,5000,5300,5500,9300,10300
+E063,New Horizon College of Engineering,Electronics & Communication,Bangalore,4400,5900,6100,6400,6600,10400,11400
+E064,New Horizon College of Engineering,Artificial Intelligence & ML,Bangalore,3700,5200,5400,5700,5900,9700,10700
+E065,New Horizon College of Engineering,Mechanical,Bangalore,6400,7900,8100,8400,8600,12400,13400
+E066,New Horizon College of Engineering,Civil,Bangalore,8900,10400,10600,10900,11100,14900,15900
+E067,CMR Institute of Technology,Computer Science,Bangalore,5200,6700,6900,7200,7400,11200,12200
+E068,CMR Institute of Technology,Information Science,Bangalore,5600,7100,7300,7600,7800,11600,12600
+E069,CMR Institute of Technology,Electronics & Communication,Bangalore,6700,8200,8400,8700,8900,12700,13700
+E070,CMR Institute of Technology,Artificial Intelligence & ML,Bangalore,6000,7500,7700,8000,8200,12000,13000
+E071,CMR Institute of Technology,Mechanical,Bangalore,8700,10200,10400,10700,10900,14700,15700
+E072,CMR Institute of Technology,Civil,Bangalore,11200,12700,12900,13200,13400,17200,18200
+E073,Reva University,Computer Science,Bangalore,6100,7600,7800,8100,8300,12100,13100
+E074,Reva University,Information Science,Bangalore,6500,8000,8200,8500,8700,12500,13500
+E075,Reva University,Electronics & Communication,Bangalore,7600,9100,9300,9600,9800,13600,14600
+E076,Reva University,Artificial Intelligence & ML,Bangalore,6900,8400,8600,8900,9100,12900,13900
+E077,Reva University,Mechanical,Bangalore,9600,11100,11300,11600,11800,15600,16600
+E078,Reva University,Civil,Bangalore,12100,13600,13800,14100,14300,18100,19100
+E079,Acharya Institute of Technology,Computer Science,Bangalore,7200,8700,8900,9200,9400,13200,14200
+E080,Acharya Institute of Technology,Information Science,Bangalore,7600,9100,9300,9600,9800,13600,14600
+E081,Acharya Institute of Technology,Electronics & Communication,Bangalore,8700,10200,10400,10700,10900,14700,15700
+E082,Acharya Institute of Technology,Artificial Intelligence & ML,Bangalore,8000,9500,9700,10000,10200,14000,15000
+E083,Acharya Institute of Technology,Mechanical,Bangalore,10700,12200,12400,12700,12900,16700,17700
+E084,Acharya Institute of Technology,Civil,Bangalore,13200,14700,14900,15200,15400,19200,20200
+E085,Atria Institute of Technology,Computer Science,Bangalore,7200,8700,8900,9200,9400,13200,14200
+E086,Atria Institute of Technology,Information Science,Bangalore,7600,9100,9300,9600,9800,13600,14600
+E087,Atria Institute of Technology,Electronics & Communication,Bangalore,8700,10200,10400,10700,10900,14700,15700
+E088,Atria Institute of Technology,Artificial Intelligence & ML,Bangalore,8000,9500,9700,10000,10200,14000,15000
+E089,Atria Institute of Technology,Mechanical,Bangalore,10700,12200,12400,12700,12900,16700,17700
+E090,Atria Institute of Technology,Civil,Bangalore,13200,14700,14900,15200,15400,19200,20200
+E091,Dr. Ambedkar Institute of Technology,Computer Science,Bangalore,4100,5600,5800,6100,6300,10100,11100
+E092,Dr. Ambedkar Institute of Technology,Information Science,Bangalore,4500,6000,6200,6500,6700,10500,11500
+E093,Dr. Ambedkar Institute of Technology,Electronics & Communication,Bangalore,5600,7100,7300,7600,7800,11600,12600
+E094,Dr. Ambedkar Institute of Technology,Artificial Intelligence & ML,Bangalore,4900,6400,6600,6900,7100,10900,11900
+E095,Dr. Ambedkar Institute of Technology,Mechanical,Bangalore,7600,9100,9300,9600,9800,13600,14600
+E096,Dr. Ambedkar Institute of Technology,Civil,Bangalore,10100,11600,11800,12100,12300,16100,17100
+E097,SJB Institute of Technology,Computer Science,Bangalore,6400,7900,8100,8400,8600,12400,13400
+E098,SJB Institute of Technology,Information Science,Bangalore,6800,8300,8500,8800,9000,12800,13800
+E099,SJB Institute of Technology,Electronics & Communication,Bangalore,7900,9400,9600,9900,10100,13900,14900
+E100,SJB Institute of Technology,Artificial Intelligence & ML,Bangalore,7200,8700,8900,9200,9400,13200,14200
+E101,SJB Institute of Technology,Mechanical,Bangalore,9900,11400,11600,11900,12100,15900,16900
+E102,SJB Institute of Technology,Civil,Bangalore,12400,13900,14100,14400,14600,18400,19400
+E103,Global Academy of Technology,Computer Science,Bangalore,7200,8700,8900,9200,9400,13200,14200
+E104,Global Academy of Technology,Information Science,Bangalore,7600,9100,9300,9600,9800,13600,14600
+E105,Global Academy of Technology,Electronics & Communication,Bangalore,8700,10200,10400,10700,10900,14700,15700
+E106,Global Academy of Technology,Artificial Intelligence & ML,Bangalore,8000,9500,9700,10000,10200,14000,15000
+E107,Global Academy of Technology,Mechanical,Bangalore,10700,12200,12400,12700,12900,16700,17700
+E108,Global Academy of Technology,Civil,Bangalore,13200,14700,14900,15200,15400,19200,20200
+E109,AMC Engineering College,Computer Science,Bangalore,8800,10300,10500,10800,11000,14800,15800
+E110,AMC Engineering College,Information Science,Bangalore,9200,10700,10900,11200,11400,15200,16200
+E111,AMC Engineering College,Electronics & Communication,Bangalore,10300,11800,12000,12300,12500,16300,17300
+E112,AMC Engineering College,Artificial Intelligence & ML,Bangalore,9600,11100,11300,11600,11800,15600,16600
+E113,AMC Engineering College,Mechanical,Bangalore,12300,13800,14000,14300,14500,18300,19300
+E114,AMC Engineering College,Civil,Bangalore,14800,16300,16500,16800,17000,20800,21800
+E115,Oxford College of Engineering,Computer Science,Bangalore,7600,9100,9300,9600,9800,13600,14600
+E116,Oxford College of Engineering,Information Science,Bangalore,8000,9500,9700,10000,10200,14000,15000
+E117,Oxford College of Engineering,Electronics & Communication,Bangalore,9100,10600,10800,11100,11300,15100,16100
+E118,Oxford College of Engineering,Artificial Intelligence & ML,Bangalore,8400,9900,10100,10400,10600,14400,15400
+E119,Oxford College of Engineering,Mechanical,Bangalore,11100,12600,12800,13100,13300,17100,18100
+E120,Oxford College of Engineering,Civil,Bangalore,13600,15100,15300,15600,15800,19600,20600
+E121,Alliance University,Computer Science,Bangalore,9800,11300,11500,11800,12000,15800,16800
+E122,Alliance University,Information Science,Bangalore,10200,11700,11900,12200,12400,16200,17200
+E123,Alliance University,Electronics & Communication,Bangalore,11300,12800,13000,13300,13500,17300,18300
+E124,Alliance University,Artificial Intelligence & ML,Bangalore,10600,12100,12300,12600,12800,16600,17600
+E125,Alliance University,Mechanical,Bangalore,13300,14800,15000,15300,15500,19300,20300
+E126,Alliance University,Civil,Bangalore,15800,17300,17500,17800,18000,21800,22800
+E127,Christ University FoE,Computer Science,Bangalore,6300,7800,8000,8300,8500,12300,13300
+E128,Christ University FoE,Information Science,Bangalore,6700,8200,8400,8700,8900,12700,13700
+E129,Christ University FoE,Electronics & Communication,Bangalore,7800,9300,9500,9800,10000,13800,14800
+E130,Christ University FoE,Artificial Intelligence & ML,Bangalore,7100,8600,8800,9100,9300,13100,14100
+E131,Christ University FoE,Mechanical,Bangalore,9800,11300,11500,11800,12000,15800,16800
+E132,Christ University FoE,Civil,Bangalore,12300,13800,14000,14300,14500,18300,19300
+E133,Presidency University,Computer Science,Bangalore,9500,11000,11200,11500,11700,15500,16500
+E134,Presidency University,Information Science,Bangalore,9900,11400,11600,11900,12100,15900,16900
+E135,Presidency University,Electronics & Communication,Bangalore,11000,12500,12700,13000,13200,17000,18000
+E136,Presidency University,Artificial Intelligence & ML,Bangalore,10300,11800,12000,12300,12500,16300,17300
+E137,Presidency University,Mechanical,Bangalore,13000,14500,14700,15000,15200,19000,20000
+E138,Presidency University,Civil,Bangalore,15500,17000,17200,17500,17700,21500,22500
+E139,JSS Academy of Technical Education,Computer Science,Bangalore,4400,5900,6100,6400,6600,10400,11400
+E140,JSS Academy of Technical Education,Information Science,Bangalore,4800,6300,6500,6800,7000,10800,11800
+E141,JSS Academy of Technical Education,Electronics & Communication,Bangalore,5900,7400,7600,7900,8100,11900,12900
+E142,JSS Academy of Technical Education,Artificial Intelligence & ML,Bangalore,5200,6700,6900,7200,7400,11200,12200
+E143,JSS Academy of Technical Education,Mechanical,Bangalore,7900,9400,9600,9900,10100,13900,14900
+E144,JSS Academy of Technical Education,Civil,Bangalore,10400,11900,12100,12400,12600,16400,17400
+E145,Sir M. Visvesvaraya Institute of Technology,Computer Science,Bangalore,3800,5300,5500,5800,6000,9800,10800
+E146,Sir M. Visvesvaraya Institute of Technology,Information Science,Bangalore,4200,5700,5900,6200,6400,10200,11200
+E147,Sir M. Visvesvaraya Institute of Technology,Electronics & Communication,Bangalore,5300,6800,7000,7300,7500,11300,12300
+E148,Sir M. Visvesvaraya Institute of Technology,Artificial Intelligence & ML,Bangalore,4600,6100,6300,6600,6800,10600,11600
+E149,Sir M. Visvesvaraya Institute of Technology,Mechanical,Bangalore,7300,8800,9000,9300,9500,13300,14300
+E150,Sir M. Visvesvaraya Institute of Technology,Civil,Bangalore,9800,11300,11500,11800,12000,15800,16800
+E151,The National Institute of Engineering,Computer Science,Mysore,3000,4500,4700,5000,5200,9000,10000
+E152,The National Institute of Engineering,Information Science,Mysore,3400,4900,5100,5400,5600,9400,10400
+E153,The National Institute of Engineering,Electronics & Communication,Mysore,4500,6000,6200,6500,6700,10500,11500
+E154,The National Institute of Engineering,Artificial Intelligence & ML,Mysore,3800,5300,5500,5800,6000,9800,10800
+E155,The National Institute of Engineering,Mechanical,Mysore,6500,8000,8200,8500,8700,12500,13500
+E156,The National Institute of Engineering,Civil,Mysore,9000,10500,10700,11000,11200,15000,16000
+E157,SJCE Mysore,Computer Science,Mysore,1100,2600,2800,3100,3300,7100,8100
+E158,SJCE Mysore,Information Science,Mysore,1500,3000,3200,3500,3700,7500,8500
+E159,SJCE Mysore,Electronics & Communication,Mysore,2600,4100,4300,4600,4800,8600,9600
+E160,SJCE Mysore,Artificial Intelligence & ML,Mysore,1900,3400,3600,3900,4100,7900,8900
+E161,SJCE Mysore,Mechanical,Mysore,4600,6100,6300,6600,6800,10600,11600
+E162,SJCE Mysore,Civil,Mysore,7100,8600,8800,9100,9300,13100,14100
+E163,Sahyadri College of Engineering,Computer Science,Mangalore,2600,4100,4300,4600,4800,8600,9600
+E164,Sahyadri College of Engineering,Information Science,Mangalore,3000,4500,4700,5000,5200,9000,10000
+E165,Sahyadri College of Engineering,Electronics & Communication,Mangalore,4100,5600,5800,6100,6300,10100,11100
+E166,Sahyadri College of Engineering,Artificial Intelligence & ML,Mangalore,3400,4900,5100,5400,5600,9400,10400
+E167,Sahyadri College of Engineering,Mechanical,Mangalore,6100,7600,7800,8100,8300,12100,13100
+E168,Sahyadri College of Engineering,Civil,Mangalore,8600,10100,10300,10600,10800,14600,15600
+E169,Canara Engineering College,Computer Science,Mangalore,3700,5200,5400,5700,5900,9700,10700
+E170,Canara Engineering College,Information Science,Mangalore,4100,5600,5800,6100,6300,10100,11100
+E171,Canara Engineering College,Electronics & Communication,Mangalore,5200,6700,6900,7200,7400,11200,12200
+E172,Canara Engineering College,Artificial Intelligence & ML,Mangalore,4500,6000,6200,6500,6700,10500,11500
+E173,Canara Engineering College,Mechanical,Mangalore,7200,8700,8900,9200,9400,13200,14200
+E174,Canara Engineering College,Civil,Mangalore,9700,11200,11400,11700,11900,15700,16700
+E175,Bearys Institute of Technology,Computer Science,Mangalore,9200,10700,10900,11200,11400,15200,16200
+E176,Bearys Institute of Technology,Information Science,Mangalore,9600,11100,11300,11600,11800,15600,16600
+E177,Bearys Institute of Technology,Electronics & Communication,Mangalore,10700,12200,12400,12700,12900,16700,17700
+E178,Bearys Institute of Technology,Artificial Intelligence & ML,Mangalore,10000,11500,11700,12000,12200,16000,17000
+E179,Bearys Institute of Technology,Mechanical,Mangalore,12700,14200,14400,14700,14900,18700,19700
+E180,Bearys Institute of Technology,Civil,Mangalore,15200,16700,16900,17200,17400,21200,22200
+E181,KLE Technological University,Computer Science,Hubli,1800,3300,3500,3800,4000,7800,8800
+E182,KLE Technological University,Information Science,Hubli,2200,3700,3900,4200,4400,8200,9200
+E183,KLE Technological University,Electronics & Communication,Hubli,3300,4800,5000,5300,5500,9300,10300
+E184,KLE Technological University,Artificial Intelligence & ML,Hubli,2600,4100,4300,4600,4800,8600,9600
+E185,KLE Technological University,Mechanical,Hubli,5300,6800,7000,7300,7500,11300,12300
+E186,KLE Technological University,Civil,Hubli,7800,9300,9500,9800,10000,13800,14800
+E187,SDM College of Engineering,Computer Science,Dharwad,2200,3700,3900,4200,4400,8200,9200
+E188,SDM College of Engineering,Information Science,Dharwad,2600,4100,4300,4600,4800,8600,9600
+E189,SDM College of Engineering,Electronics & Communication,Dharwad,3700,5200,5400,5700,5900,9700,10700
+E190,SDM College of Engineering,Artificial Intelligence & ML,Dharwad,3000,4500,4700,5000,5200,9000,10000
+E191,SDM College of Engineering,Mechanical,Dharwad,5700,7200,7400,7700,7900,11700,12700
+E192,SDM College of Engineering,Civil,Dharwad,8200,9700,9900,10200,10400,14200,15200
+E193,Gogte Institute of Technology,Computer Science,Belgaum,4800,6300,6500,6800,7000,10800,11800
+E194,Gogte Institute of Technology,Information Science,Belgaum,5200,6700,6900,7200,7400,11200,12200
+E195,Gogte Institute of Technology,Electronics & Communication,Belgaum,6300,7800,8000,8300,8500,12300,13300
+E196,Gogte Institute of Technology,Artificial Intelligence & ML,Belgaum,5600,7100,7300,7600,7800,11600,12600
+E197,Gogte Institute of Technology,Mechanical,Belgaum,8300,9800,10000,10300,10500,14300,15300
+E198,Gogte Institute of Technology,Civil,Belgaum,10800,12300,12500,12800,13000,16800,17800
+E199,KLS VDRIT,Computer Science,Haliyal,5200,6700,6900,7200,7400,11200,12200
+E200,KLS VDRIT,Information Science,Haliyal,5600,7100,7300,7600,7800,11600,12600
+E201,KLS VDRIT,Electronics & Communication,Haliyal,6700,8200,8400,8700,8900,12700,13700
+E202,KLS VDRIT,Artificial Intelligence & ML,Haliyal,6000,7500,7700,8000,8200,12000,13000
+E203,KLS VDRIT,Mechanical,Haliyal,8700,10200,10400,10700,10900,14700,15700
+E204,KLS VDRIT,Civil,Haliyal,11200,12700,12900,13200,13400,17200,18200
+E205,Government Engineering College,Computer Science,Hassan,5600,7100,7300,7600,7800,11600,12600
+E206,Government Engineering College,Information Science,Hassan,6000,7500,7700,8000,8200,12000,13000
+E207,Government Engineering College,Electronics & Communication,Hassan,7100,8600,8800,9100,9300,13100,14100
+E208,Government Engineering College,Artificial Intelligence & ML,Hassan,6400,7900,8100,8400,8600,12400,13400
+E209,Government Engineering College,Mechanical,Hassan,9100,10600,10800,11100,11300,15100,16100
+E210,Government Engineering College,Civil,Hassan,11600,13100,13300,13600,13800,17600,18600
+E211,Government Engineering College,Computer Science,Ramanagara,3500,5000,5200,5500,5700,9500,10500
+E212,Government Engineering College,Information Science,Ramanagara,3900,5400,5600,5900,6100,9900,10900
+E213,Government Engineering College,Electronics & Communication,Ramanagara,5000,6500,6700,7000,7200,11000,12000
+E214,Government Engineering College,Artificial Intelligence & ML,Ramanagara,4300,5800,6000,6300,6500,10300,11300
+E215,Government Engineering College,Mechanical,Ramanagara,7000,8500,8700,9000,9200,13000,14000
+E216,Government Engineering College,Civil,Ramanagara,9500,11000,11200,11500,11700,15500,16500
+E217,Siddaganga Institute of Technology,Computer Science,Tumkur,3500,5000,5200,5500,5700,9500,10500
+E218,Siddaganga Institute of Technology,Information Science,Tumkur,3900,5400,5600,5900,6100,9900,10900
+E219,Siddaganga Institute of Technology,Electronics & Communication,Tumkur,5000,6500,6700,7000,7200,11000,12000
+E220,Siddaganga Institute of Technology,Artificial Intelligence & ML,Tumkur,4300,5800,6000,6300,6500,10300,11300
+E221,Siddaganga Institute of Technology,Mechanical,Tumkur,7000,8500,8700,9000,9200,13000,14000
+E222,Siddaganga Institute of Technology,Civil,Tumkur,9500,11000,11200,11500,11700,15500,16500
+E223,PES College of Engineering,Computer Science,Mandya,3800,5300,5500,5800,6000,9800,10800
+E224,PES College of Engineering,Information Science,Mandya,4200,5700,5900,6200,6400,10200,11200
+E225,PES College of Engineering,Electronics & Communication,Mandya,5300,6800,7000,7300,7500,11300,12300
+E226,PES College of Engineering,Artificial Intelligence & ML,Mandya,4600,6100,6300,6600,6800,10600,11600
+E227,PES College of Engineering,Mechanical,Mandya,7300,8800,9000,9300,9500,13300,14300
+E228,PES College of Engineering,Civil,Mandya,9800,11300,11500,11800,12000,15800,16800
+E229,NMIT (Yelahanka),Computer Science,Bangalore,4200,5700,5900,6200,6400,10200,11200
+E230,NMIT (Yelahanka),Information Science,Bangalore,4600,6100,6300,6600,6800,10600,11600
+E231,NMIT (Yelahanka),Electronics & Communication,Bangalore,5700,7200,7400,7700,7900,11700,12700
+E232,NMIT (Yelahanka),Artificial Intelligence & ML,Bangalore,5000,6500,6700,7000,7200,11000,12000
+E233,NMIT (Yelahanka),Mechanical,Bangalore,7700,9200,9400,9700,9900,13700,14700
+E234,NMIT (Yelahanka),Civil,Bangalore,10200,11700,11900,12200,12400,16200,17200
+E235,KS Institute of Technology,Computer Science,Bangalore,6800,8300,8500,8800,9000,12800,13800
+E236,KS Institute of Technology,Information Science,Bangalore,7200,8700,8900,9200,9400,13200,14200
+E237,KS Institute of Technology,Electronics & Communication,Bangalore,8300,9800,10000,10300,10500,14300,15300
+E238,KS Institute of Technology,Artificial Intelligence & ML,Bangalore,7600,9100,9300,9600,9800,13600,14600
+E239,KS Institute of Technology,Mechanical,Bangalore,10300,11800,12000,12300,12500,16300,17300
+E240,KS Institute of Technology,Civil,Bangalore,12800,14300,14500,14800,15000,18800,19800
+E241,KS School of Engg & Mgmt,Computer Science,Bangalore,7200,8700,8900,9200,9400,13200,14200
+E242,KS School of Engg & Mgmt,Information Science,Bangalore,7600,9100,9300,9600,9800,13600,14600
+E243,KS School of Engg & Mgmt,Electronics & Communication,Bangalore,8700,10200,10400,10700,10900,14700,15700
+E244,KS School of Engg & Mgmt,Artificial Intelligence & ML,Bangalore,8000,9500,9700,10000,10200,14000,15000
+E245,KS School of Engg & Mgmt,Mechanical,Bangalore,10700,12200,12400,12700,12900,16700,17700
+E246,KS School of Engg & Mgmt,Civil,Bangalore,13200,14700,14900,15200,15400,19200,20200
+E247,East West Institute of Technology,Computer Science,Bangalore,8200,9700,9900,10200,10400,14200,15200
+E248,East West Institute of Technology,Information Science,Bangalore,8600,10100,10300,10600,10800,14600,15600
+E249,East West Institute of Technology,Electronics & Communication,Bangalore,9700,11200,11400,11700,11900,15700,16700
+E250,East West Institute of Technology,Artificial Intelligence & ML,Bangalore,9000,10500,10700,11000,11200,15000,16000
+E251,East West Institute of Technology,Mechanical,Bangalore,11700,13200,13400,13700,13900,17700,18700
+E252,East West Institute of Technology,Civil,Bangalore,14200,15700,15900,16200,16400,20200,21200
+E253,Don Bosco Institute of Technology,Computer Science,Bangalore,8700,10200,10400,10700,10900,14700,15700
+E254,Don Bosco Institute of Technology,Information Science,Bangalore,9100,10600,10800,11100,11300,15100,16100
+E255,Don Bosco Institute of Technology,Electronics & Communication,Bangalore,10200,11700,11900,12200,12400,16200,17200
+E256,Don Bosco Institute of Technology,Artificial Intelligence & ML,Bangalore,9500,11000,11200,11500,11700,15500,16500
+E257,Don Bosco Institute of Technology,Mechanical,Bangalore,12200,13700,13900,14200,14400,18200,19200
+E258,Don Bosco Institute of Technology,Civil,Bangalore,14700,16200,16400,16700,16900,20700,21700
+E259,Rajarajeswari College of Engineering,Computer Science,Bangalore,4900,6400,6600,6900,7100,10900,11900
+E260,Rajarajeswari College of Engineering,Information Science,Bangalore,5300,6800,7000,7300,7500,11300,12300
+E261,Rajarajeswari College of Engineering,Electronics & Communication,Bangalore,6400,7900,8100,8400,8600,12400,13400
+E262,Rajarajeswari College of Engineering,Artificial Intelligence & ML,Bangalore,5700,7200,7400,7700,7900,11700,12700
+E263,Rajarajeswari College of Engineering,Mechanical,Bangalore,8400,9900,10100,10400,10600,14400,15400
+E264,Rajarajeswari College of Engineering,Civil,Bangalore,10900,12400,12600,12900,13100,16900,17900
+E265,Dayananda Sagar Academy of Technology,Computer Science,Bangalore,5200,6700,6900,7200,7400,11200,12200
+E266,Dayananda Sagar Academy of Technology,Information Science,Bangalore,5600,7100,7300,7600,7800,11600,12600
+E267,Dayananda Sagar Academy of Technology,Electronics & Communication,Bangalore,6700,8200,8400,8700,8900,12700,13700
+E268,Dayananda Sagar Academy of Technology,Artificial Intelligence & ML,Bangalore,6000,7500,7700,8000,8200,12000,13000
+E269,Dayananda Sagar Academy of Technology,Mechanical,Bangalore,8700,10200,10400,10700,10900,14700,15700
+E270,Dayananda Sagar Academy of Technology,Civil,Bangalore,11200,12700,12900,13200,13400,17200,18200
+E271,"Jain University, Faculty of Engg",Computer Science,Bangalore,6700,8200,8400,8700,8900,12700,13700
+E272,"Jain University, Faculty of Engg",Information Science,Bangalore,7100,8600,8800,9100,9300,13100,14100
+E273,"Jain University, Faculty of Engg",Electronics & Communication,Bangalore,8200,9700,9900,10200,10400,14200,15200
+E274,"Jain University, Faculty of Engg",Artificial Intelligence & ML,Bangalore,7500,9000,9200,9500,9700,13500,14500
+E275,"Jain University, Faculty of Engg",Mechanical,Bangalore,10200,11700,11900,12200,12400,16200,17200
+E276,"Jain University, Faculty of Engg",Civil,Bangalore,12700,14200,14400,14700,14900,18700,19700
+E277,CMR University SoET,Computer Science,Bangalore,6900,8400,8600,8900,9100,12900,13900
+E278,CMR University SoET,Information Science,Bangalore,7300,8800,9000,9300,9500,13300,14300
+E279,CMR University SoET,Electronics & Communication,Bangalore,8400,9900,10100,10400,10600,14400,15400
+E280,CMR University SoET,Artificial Intelligence & ML,Bangalore,7700,9200,9400,9700,9900,13700,14700
+E281,CMR University SoET,Mechanical,Bangalore,10400,11900,12100,12400,12600,16400,17400
+E282,CMR University SoET,Civil,Bangalore,12900,14400,14600,14900,15100,18900,19900
+E283,Dayananda Sagar University,Computer Science,Bangalore,7700,9200,9400,9700,9900,13700,14700
+E284,Dayananda Sagar University,Information Science,Bangalore,8100,9600,9800,10100,10300,14100,15100
+E285,Dayananda Sagar University,Electronics & Communication,Bangalore,9200,10700,10900,11200,11400,15200,16200
+E286,Dayananda Sagar University,Artificial Intelligence & ML,Bangalore,8500,10000,10200,10500,10700,14500,15500
+E287,Dayananda Sagar University,Mechanical,Bangalore,11200,12700,12900,13200,13400,17200,18200
+E288,Dayananda Sagar University,Civil,Bangalore,13700,15200,15400,15700,15900,19700,20700
+E289,PES University EC Campus,Computer Science,Bangalore,1200,2700,2900,3200,3400,7200,8200
+E290,PES University EC Campus,Information Science,Bangalore,1600,3100,3300,3600,3800,7600,8600
+E291,PES University EC Campus,Electronics & Communication,Bangalore,2700,4200,4400,4700,4900,8700,9700
+E292,PES University EC Campus,Artificial Intelligence & ML,Bangalore,2000,3500,3700,4000,4200,8000,9000
+E293,PES University EC Campus,Mechanical,Bangalore,4700,6200,6400,6700,6900,10700,11700
+E294,PES University EC Campus,Civil,Bangalore,7200,8700,8900,9200,9400,13200,14200
