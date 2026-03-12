@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ArcGuide — Smart College & Career Advisor</title>
+    <link rel="stylesheet" href="/static/css/style.css" />
+  </head>
+
+  <body>
+    <header class="nav">
+      <div class="brand">
+        <span class="dot"></span>
+        ArcGuide
+      </div>
+
+      <div class="chip">AI • ML • GPT Powered</div>
+    </header>
+
+    <section class="hero">
+      <h1>
+        Make Smarter <span>College Decisions</span><br />
+        Build a Stronger Career.
+      </h1>
+      <p>
+        KCET-based admission prediction + structured career roadmap — everything
+        in one intelligent platform.
+      </p>
+    </section>
+
+    <main class="wrap">
+      <!-- ================= COLLEGE PREDICTOR ================= -->
+      <section class="section-block">
+        <div class="section-header">
+          <h2>🎓 College Predictor</h2>
+          <p>
+            Get realistic admission probabilities ranked by highest chances
+            first.
+          </p>
+        </div>
+
+        <div class="card center-card">
+          <div class="grid">
+            <div class="field">
+              <label>Your Rank</label>
+              <input id="rank" type="number" placeholder="Enter KCET Rank" />
+            </div>
+
+            <div class="field">
+              <label>Category</label>
+              <select id="category">
+                <option>GM</option>
+                <option>2AG</option>
+                <option>2BG</option>
+                <option>3AG</option>
+                <option>3BG</option>
+                <option>SCG</option>
+                <option>STG</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Preferred Branch</label>
+              <select id="course">
+                <option>Computer Science and Engineering</option>
+                <option>Information Science and Engineering</option>
+                <option>Artificial Intelligence and Machine Learning</option>
+                <option>Electronics and Communication Engineering</option>
+                <option>Electrical and Electronics Engineering</option>
+                <option>Mechanical Engineering</option>
+                <option>Civil Engineering</option>
+                <option>Biotechnology</option>
+                <option>Internet of Things</option>
+                <option>Data Science</option>
+              </select>
+            </div>
+
+            <div class="field full">
+              <button id="predictBtn" class="btn primary">
+                Predict Best Colleges →
+              </button>
+            </div>
+          </div>
+
+          <div id="overview" class="overview"></div>
+          <div id="colleges" class="cards"></div>
+          <div id="tips" class="tips"></div>
+        </div>
+      </section>
+
+      <!-- ================= SKILLS ADVISOR ================= -->
+      <section class="section-block">
+        <div class="section-header">
+          <h2>🧠 Skills & Career Roadmap</h2>
+          <p>
+            Structured 8-week action plan based on your goals and strengths.
+          </p>
+        </div>
+
+        <div class="card center-card">
+          <div class="grid">
+            <div class="field">
+              <label>Your Interests</label>
+              <input id="interests" placeholder="AI, Web Dev, Robotics..." />
+            </div>
+
+            <div class="field">
+              <label>Your Strengths</label>
+              <input id="strengths" placeholder="Coding, Math, Design..." />
+            </div>
+
+            <div class="field">
+              <label>Career Goal</label>
+              <select id="goal">
+                <option>Product Job</option>
+                <option>Higher Studies</option>
+                <option>Startup</option>
+                <option>Research</option>
+                <option>Govt Exams</option>
+                <option>Abroad</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Hours per Week</label>
+              <input id="hours" type="number" value="8" />
+            </div>
+
+            <div class="field full">
+              <button id="skillsBtn" class="btn primary">
+                Generate Roadmap →
+              </button>
+            </div>
+          </div>
+
+          <div id="paths" class="cards"></div>
+          <div id="next30" class="tips"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">ArcGuide — Smarter decisions. Clearer paths.</footer>
+
+    <script src="/static/js/app.js"></script>
+  </body>
+</html>
